@@ -1,0 +1,117 @@
+h1  {
+    color:white;
+    background-color:#0C7890;
+    text-align: center;
+    border: 60px #0C7890 solid;
+    border-radius:30px;
+    font-size:50px;
+}
+body {
+    font-size:20px;
+    background-color:#ACC8E5;
+    color:#112A46;
+}
+header{
+    font-size: 20px;
+}
+.heisenberg{
+    display: flex;
+    flex-direction: column;
+}
+h2 {
+    text-align:center;
+}
+li {
+    font-size: 25px;
+}
+body p {
+    font-size:15px;
+}
+h1 footer {
+    font-size:40px;
+}
+img src {
+    position: relative;
+    float:right;
+}
+.two {
+    height: 215px;
+    width: 450px;
+    border-radius:3%;
+}
+
+.two:hover{
+height: 225px;
+width: 470px;
+}
+
+
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  background-color: #0398ba;
+  justify-content: center;
+}
+
+
+.menu-list li {
+  position: relative;
+}
+
+.menu-list li a {
+  display: block;
+  padding: 15px 25px;
+  text-decoration: none;
+  color: white;
+  font-family: Arial, sans-serif;
+  transition: 0.3s; 
+}
+
+.menu-list li a:hover {
+  background-color: #0890ae;
+  color: #fffdf5;
+}
+
+.image2 {
+    margin: right 200px;
+}
+
+footer p {
+font-size:30px;
+}
+
+.fotir {
+font-size:10px;
+}
+footer h2 {
+border:15px #81d0e2 solid;
+border-radius:30px;
+background-color: #81d0e2;
+color: #112A46;
+}
+
+.first{
+border-radius: 3%;
+}
+
+.first:hover{
+height: 225px;
+width: 470px;
+}
+
+.three{
+border-radius: 3%;
+}
+
+.textbl{
+margin-left:800px;
+margin-top:-310px;;
+position: relative;
+font-size: 17px;
+}
+
+.sabnautica{
+border-radius:3%;
+}

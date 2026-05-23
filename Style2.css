@@ -1,0 +1,54 @@
+body {
+    background-color:#ACC8E5;
+}
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  background-color: #0398ba;
+  justify-content: center;
+}
+
+
+.menu-list li {
+  position: relative;
+}
+
+.menu-list li a {
+  display: block;
+  padding: 15px 25px;
+  text-decoration: none;
+  color: white;
+  font-family: Arial, sans-serif;
+  transition: 0.3s; 
+}
+
+.menu-list li a:hover {
+  background-color: #0890ae;
+  color: #fffdf5;
+}
+
+.bebebe{
+position: relative;
+float:left;
+top:30px;
+left:-90px;
+}
+.image_gta {
+height:30%;
+width:305;
+}
+
+.budjet {
+position:relative;
+text-align: center;
+
+}
+
+.GlazikAlmazik {
+float:right;
+}
+.text_p{
+position: relative;
+}
